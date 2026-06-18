@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book a plumbing service or make an enquiry with Leadbasher Plumbing.Co. Lead pipe inspection, repairs, installations and more.">
+    <meta name="keywords" content="book plumber, plumbing enquiry, lead pipe inspection booking, plumbing service request">
     <title>Enquiry | Leadbasher Plumbing.Co | Safe & Clean Water Solutions</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -28,17 +30,20 @@
     <p>Please fill out the form below and our team will get back to you shortly.</p>
 
     <!-- Enquiry Form -->
-    <form action="#" method="post">
+    <form id="enquiry-form" action="#" method="post" novalidate>
         
         <h3>Contact Information</h3>
         <label for="fullname">Full Name:</label><br>
         <input type="text" id="fullname" name="fullname" required>
+        <span class="form-error" id="fullname-error"></span>
 
         <label for="email">Email Address:</label>
         <input type="email" id="email" name="email" required>
+        <span class="form-error" id="enq-email-error"></span>
 
         <label for="phone">Phone Number:</label>
         <input type="tel" id="phone" name="phone">
+        <span class="form-error" id="phone-error"></span>
 
         <h3>Service Details</h3>
         <label for="service_type">Type of Service Needed:</label><br>
@@ -49,6 +54,7 @@
             <option value="emergency">Emergency Plumbing</option>
             <option value="other">Other</option>
         </select>
+        <span class="form-error" id="service-error"></span>
 
         <fieldset style="border:none; padding:0; margin-bottom:1rem;">
         <label>Urgency:</label><br>
@@ -57,21 +63,27 @@
                 
                 <input type="radio" id="high" name="urgency" value="high" style="width:auto;">
                 <label for="high" style="display:inline; font-weight:normal;">Urgent / Emergency</label>
+                <span class="form-error" id="urgency-error"></span>
             </fieldset>
 
-        <label for="message">Describe your issue:</label>
-        <textarea id="message" name="message" rows="5" cols="40" placeholder="Please provide details about the plumbing issue..."></textarea><br><br>
+        <label for="enq-message">Describe your issue:</label>
+            <textarea id="enq-message" name="message" rows="5" cols="40" placeholder="Please provide details about the plumbing issue..." required></textarea>
+            <span class="form-error" id="enq-message-error"></span>
 
-        <button type="submit">Submit Enquiry</button>
-        <button type="reset" style="background-color: #aaa;">Clear Form</button>
+         <button type="submit">Submit Enquiry</button>
+            <button type="reset" class="btn-secondary">Clear Form</button>
 
     </form>
+
+    <p class="form-success" id="enquiry-success" style="display:none;">Thank you! Your enquiry has been submitted. We will contact you shortly.</p>
     </main>
 
 
     <footer>
         <p>&copy; 2026 Leadbasher Plumbing.Co - Safe & Clean Water Solutions</p>
     </footer>
+
+    <script src="javascript/main.js"></script>
 
 </body>
 </html>

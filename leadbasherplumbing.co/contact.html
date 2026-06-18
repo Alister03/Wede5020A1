@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Leadbasher Plumbing.Co for emergencies, quotes, or general enquiries. Phone, email, and online form available.">
+    <meta name="keywords" content="contact plumber, plumbing emergency, plumbing quote, Leadbasher contact">
     <title>Contact Us - Leadbasher Plumbing Co.</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -26,42 +28,59 @@
     <h2>Contact Us</h2>
     <p>Have an emergency or need a quote? Reach out to the experts at Leadbasher Plumbing Co.</p>
 
-    <section>
+    <section class="fade-in">
     <h3>Send us a Message</h3>
-    <form>
+    <form id="contact-form" action="#" method="post" novalidate>
     
             <label for="name">Full Name</label>
             <input type="text" id="name" name="name" placeholder="Your Name">
-    
+            <span class="form-error" id="name-error"></span>
 
         
             <label for="email">Email Address</label>
             <input type="email" id="email" name="email" placeholder="Your Email">
-    
+            <span class="form-error" id="email-error"></span>
 
         
             <label for="subject">Subject</label>
             <input type="text" id="subject" name="subject" placeholder="e.g., Leaking Pipe, Installation">
-    
+            <span class="form-error" id="subject-error"></span>
 
         
             <label for="message">Message</label>
             <textarea id="message" name="message" rows="5" placeholder="How can we help?"></textarea>
-        
+            <span class="form-error" id="message-error"></span>
 
         <button type="submit">Submit</button>
     </form>
 
-    </section>
+    <p class="form-success" id="contact-success" style="display:none;">Thank you! Your message has been sent. We will get back to you soon.</p>
+        </section>
 
-    <section>
+
+    <section class="fade-in">
     <h3>Get In Touch</h3>
     <p><strong>Address:</strong> 123 Pipe Lane, Water City, WC 1620</p>
     <p><strong>Phone:</strong> (+27) 84 485 2048</p>
     <p><strong>Email:</strong> service@leadbasherplumbing.co.za</p>
     </section>
 
-    <section>
+<section class="fade-in">
+            <h3>Our Location</h3>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28768.448740299!2d28.03!3d-26.20!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e950e4b5b5b5b5b%3A0x1234567890abcdef!2sWater%20City!5e0!3m2!1sen!2sza!4v1234567890"
+                    width="100%"
+                    height="300"
+                    style="border:0; border-radius: 5px;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    title="Leadbasher Plumbing location on Google Maps">
+                </iframe>
+            </div>
+        </section>
+
+    <section class="fade-in">
     <h3>Business Hours</h3>
     <ul>
         <li>Mon - Fri: 8:00 AM - 6:00 PM</li>
@@ -74,6 +93,8 @@
     <footer>
         <p>&copy; 2026 Leadbasher Plumbing.Co</p>
     </footer>
+
+    <script src="javascript/main.js"></script>
 
 </body>
 </html>

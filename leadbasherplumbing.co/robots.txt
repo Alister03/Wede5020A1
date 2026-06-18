@@ -1,0 +1,10 @@
+# robots.txt for Leadbasher Plumbing.Co
+# Instructs search engine crawlers which pages to index
+
+User-agent: *
+Allow: /
+Disallow: /css/
+Disallow: /javascript/
+
+# Point to sitemap
+Sitemap: sitemap.xml
