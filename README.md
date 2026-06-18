@@ -10,3 +10,8 @@ Goals: Leads of good quality (To request bookings)
 Features include sumbission sheet for contacting company and a catalogue of DIY parts.
 website started as a simple code with no css (Part1) 
 website includes css in part 2 and better alignment and functioning.
+in the part 3 of this POE i have tried to add interactive elements, maps and JS animations.
+dyanmic buttons and fall away information has been added
+on and off page SEO was added
+robots txt was added 
+form validations added 
